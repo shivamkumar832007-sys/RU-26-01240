@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            max-width: 350px;
+            margin: auto;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid navy;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px gray;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background-color: lightyellow;
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: navy;
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 15px;
+            }
+
+            .card {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="shivam_5.jpg"
+        width="120"
+        height="120">
+
+        <h2>Shivam Mandal</h2>
+        <p>B.Tech CSE Student</p>
+        <p>College: Rungta University</p>
+        <p>Course: Computer Science and Engineering</p>
+        <p>Year: First Year</p>
+
+        <button id="showBtn">Show More</button>
+        <p id="extraInfo" hidden>
+            Interested in Python and Web Development.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
